@@ -1,0 +1,56 @@
+{
+  "task": "Tumor / No Tumor (P(Tumor)=glioma+meningioma+pituitary, threshold 0.5)",
+  "source": "held-out test split file (test.txt)",
+  "test_images": 1056,
+  "accuracy": 0.9896,
+  "precision_tumor": 0.9913,
+  "recall_tumor": 0.995,
+  "f1_tumor": 0.9932,
+  "confusion_matrix_labels": [
+    "No Tumor",
+    "Tumor"
+  ],
+  "confusion_matrix": [
+    [
+      246,
+      7
+    ],
+    [
+      4,
+      799
+    ]
+  ],
+  "four_class_accuracy": 0.9328,
+  "four_class_confusion_matrix": [
+    [
+      246,
+      22,
+      0,
+      1
+    ],
+    [
+      17,
+      237,
+      3,
+      12
+    ],
+    [
+      0,
+      5,
+      248,
+      0
+    ],
+    [
+      2,
+      7,
+      2,
+      254
+    ]
+  ],
+  "classes": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ]
+}

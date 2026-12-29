@@ -1,0 +1,16 @@
+{
+  "model": "mobilenetv2",
+  "phase": "head-only",
+  "epochs_run": 12,
+  "epochs_requested": 12,
+  "fine_tune_epochs": 0,
+  "batch_size": 16,
+  "train_images": 4907,
+  "val_images": 1050,
+  "best_val_accuracy": 0.9285714030265808,
+  "best_val_loss": 0.20124652981758118,
+  "training_minutes": 17.3,
+  "checkpoint": "models/mri_mobilenetv2_best.keras",
+  "loss": "categorical_crossentropy",
+  "optimizer": "Adam"
+}
